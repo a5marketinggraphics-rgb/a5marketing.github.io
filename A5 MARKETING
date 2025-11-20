@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing Page</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 20px;
+            max-width: 420px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        h1 {
+            margin-bottom: 10px;
+        }
+        p {
+            margin-bottom: 25px;
+            color: #555;
+        }
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            margin: 10px 0;
+            border-radius: 10px;
+            text-decoration: none;
+            color: white;
+            font-size: 16px;
+        }
+        .facebook { background: #1877f2; }
+        .instagram { background: #e1306c; }
+        .whatsapp { background: #25d366; }
+        .tiktok { background: #111111; }
+        .youtube { background: #ff0000; }
+        .linkedin { background: #0a66c2; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Your Brand Name</h1>
+        <p>Welcome to our official landing page. Connect with us on all platforms.</p>
+
+        <a href="#" class="btn facebook">Facebook</a>
+        <a href="#" class="btn instagram">Instagram</a>
+        <a href="#" class="btn whatsapp">WhatsApp</a>
+    </div>
+</body>
+</html>
